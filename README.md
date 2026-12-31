@@ -6,6 +6,8 @@ An MCP (Model Context Protocol) server for performing accessibility audits on we
   <img width="380" height="200" src="https://glama.ai/mcp/servers/@priyankark/a11y-mcp/badge" alt="a11y-mcp MCP server" />
 </a>
 
+**Also checking performance?** Try [lighthouse-mcp](https://github.com/priyankark/lighthouse-mcp), which runs Google Lighthouse audits from your AI assistant. The two servers work well side by side.
+
 ## Features
 
 - Perform detailed accessibility audits on any webpage
